@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Space Grotesk", system-ui, sans-serif;
+  --font-serif: "Instrument Serif", serif;
+
+  --color-background: #FAF6EE;      /* Vintage Cream Warm background */
+  --color-foreground: #2D2824;      /* Deep Ink charcoal */
+  --color-card: #FAF6EE;
+  --color-card-foreground: #2D2824;
+  --color-popover: #FAF6EE;
+  --color-popover-foreground: #2D2824;
+
+  --color-primary: #E07A5F;         /* Retro TerraCotta Orange */
+  --color-primary-foreground: #FAF6EE;
+  
+  --color-secondary: #81B29A;       /* Retro Antique Teal / Sage */
+  --color-secondary-foreground: #2D2824;
+
+  --color-muted: #EADFC9;           /* Mid-tone cream/sepia gray */
+  --color-muted-foreground: #665C54; /* Warm dark gray */
+
+  --color-accent: #F2CC8F;          /* Retro Mustard Cream */
+  --color-accent-foreground: #2D2824;
+
+  --color-destructive: #C94C4C;     /* Muted retro red */
+  --color-destructive-foreground: #FAF6EE;
+
+  --color-border: #2D2824;          /* Dark ink borders */
+  --color-input: #2D2824;
+  --color-ring: #E07A5F;
+
+  --radius-lg: 4px;                  /* Classic retro boxy corners */
+  --radius-md: 4px;
+  --radius-sm: 2px;
+  
+  --shadow-retro: 4px 4px 0px 0px #2D2824;
+  --shadow-retro-hover: 2px 2px 0px 0px #2D2824;
+  --shadow-retro-sm: 2px 2px 0px 0px #2D2824;
+  --shadow-retro-lg: 6px 6px 0px 0px #2D2824;
+}
+
+@layer utilities {
+  .retro-border {
+    border: 2px solid #2D2824;
+  }
+  .retro-card {
+    border: 2px solid #2D2824;
+    background-color: #FAF6EE;
+    box-shadow: 4px 4px 0px 0px #2D2824;
+    border-radius: 4px;
+  }
+  .retro-shadow-solid {
+    box-shadow: 4px 4px 0px 0px #2D2824;
+  }
+  .retro-shadow-solid-sm {
+    box-shadow: 2px 2px 0px 0px #2D2824;
+  }
+  .retro-shadow-solid-lg {
+    box-shadow: 6px 6px 0px 0px #2D2824;
+  }
+  .retro-btn-primary {
+    border: 2px solid #2D2824;
+    background-color: #E07A5F;
+    color: #FAF6EE;
+    font-weight: 600;
+    box-shadow: 3px 3px 0px 0px #2D2824;
+    transition: all 0.15s ease-in-out;
+  }
+  .retro-btn-primary:hover {
+    transform: translate(1px, 1px);
+    box-shadow: 2px 2px 0px 0px #2D2824;
+    background-color: #d1694d;
+  }
+  .retro-btn-secondary {
+    border: 2px solid #2D2824;
+    background-color: #81B29A;
+    color: #2D2824;
+    font-weight: 600;
+    box-shadow: 3px 3px 0px 0px #2D2824;
+    transition: all 0.15s ease-in-out;
+  }
+  .retro-btn-secondary:hover {
+    transform: translate(1px, 1px);
+    box-shadow: 2px 2px 0px 0px #2D2824;
+    background-color: #71a28a;
+  }
+  .retro-input {
+    border: 2px solid #2D2824;
+    background-color: #FAF6EE;
+    color: #2D2824;
+    border-radius: 4px;
+    padding: 0.5rem 0.75rem;
+    transition: all 0.15s ease-in-out;
+  }
+  .retro-input:focus {
+    outline: none;
+    box-shadow: 2px 2px 0px 0px #2D2824;
+  }
+}
+
+body {
+  background-color: #FAF6EE;
+  color: #2D2824;
+  font-family: "Space Grotesk", system-ui, sans-serif;
+  margin: 0;
+  padding: 0;
+}

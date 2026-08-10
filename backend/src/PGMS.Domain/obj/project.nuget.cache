@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "TPqygYfzwrs=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\shreyas kapse\\OneDrive\\Desktop\\PG-Management-SaaS\\backend\\src\\PGMS.Domain\\PGMS.Domain.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\shreyas kapse\\.nuget\\packages\\mediatr.contracts\\2.0.1\\mediatr.contracts.2.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}

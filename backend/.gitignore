@@ -1,0 +1,12 @@
+# .NET Backend local gitignore
+[Bb]in/
+[Ob]j/
+[Dd]ebug/
+[Rr]elease/
+*.user
+*.suo
+.vs/
+.vscode/
+.idea/
+*.log
+build-artifacts/
